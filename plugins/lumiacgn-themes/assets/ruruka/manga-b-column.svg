@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <style>
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes glow { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    .sigil { transform-origin: 28px 28px; animation: spin 24s linear infinite; }
+    .gem { animation: glow 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .sigil, .gem { animation: none; } }
+  </style>
+  <g fill="none" stroke-linecap="round">
+    <line x1="6" y1="10" x2="6" y2="990" stroke="#D9A74A" stroke-width="2" stroke-opacity="0.70" vector-effect="non-scaling-stroke"/>
+    <line x1="14" y1="20" x2="14" y2="980" stroke="#E03074" stroke-width="1" stroke-dasharray="6 10" stroke-opacity="0.52" vector-effect="non-scaling-stroke"/>
+    <line x1="986" y1="20" x2="986" y2="980" stroke="#E03074" stroke-width="1" stroke-dasharray="6 10" stroke-opacity="0.52" vector-effect="non-scaling-stroke"/>
+    <line x1="994" y1="10" x2="994" y2="990" stroke="#D9A74A" stroke-width="2" stroke-opacity="0.70" vector-effect="non-scaling-stroke"/>
+  </g>
+  <svg x="0" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMinYMin meet">
+    <g class="sigil" fill="none">
+      <circle cx="28" cy="28" r="16" stroke="#D9A74A" stroke-width="1.3" stroke-opacity="0.8"/>
+      <rect x="17" y="17" width="22" height="22" stroke="#E03074" stroke-width="1" stroke-opacity="0.75"/>
+      <rect x="17" y="17" width="22" height="22" transform="rotate(45 28 28)" stroke="#D9A74A" stroke-width="1" stroke-opacity="0.75"/>
+    </g>
+    <path class="gem" d="M28 22l4 6-4 6-4-6Z" fill="#E03074"/>
+  </svg>
+  <svg x="944" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMaxYMin meet">
+    <g class="sigil" fill="none">
+      <circle cx="28" cy="28" r="16" stroke="#D9A74A" stroke-width="1.3" stroke-opacity="0.8"/>
+      <rect x="17" y="17" width="22" height="22" stroke="#E03074" stroke-width="1" stroke-opacity="0.75"/>
+      <rect x="17" y="17" width="22" height="22" transform="rotate(45 28 28)" stroke="#D9A74A" stroke-width="1" stroke-opacity="0.75"/>
+    </g>
+    <path class="gem" d="M28 22l4 6-4 6-4-6Z" fill="#E03074"/>
+  </svg>
+  <svg x="0" y="944" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMinYMax meet">
+    <path class="gem" d="M12 44l4-8 4 8-4 8Z" fill="#D9A74A" opacity="0.85"/>
+  </svg>
+  <svg x="944" y="944" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMaxYMax meet">
+    <path class="gem" d="M44 44l-4-8-4 8 4 8Z" fill="#D9A74A" opacity="0.85"/>
+  </svg>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "gemini-twin-stars-light",
+  "label": "Gemini · 双子星辉",
+  "mode": "light",
+  "seeds": {
+    "background": "#F7F5FF",
+    "foreground": "#1D1936",
+    "primary": "#5648CC",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#B81D66",
+    "sidebar": "#EAE5FA",
+    "card": "#FFFFFF",
+    "homeGlow": "#6F8CFF2E",
+    "border": "#5648CC26",
+    "cardBorder": "#B81D6632",
+    "link": "#3E38B8",
+    "success": "#0E6B4A",
+    "warning": "#8A5400",
+    "error": "#B81D60",
+    "sidebarStrong": "#DED6F5",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#5648CC50",
+    "cardBorderStrong": "#B81D6660"
+  },
+  "syntax": {
+    "comment": "#625C82",
+    "punctuation": "#3A345C",
+    "property": "#3A34B8",
+    "deleted": "#B81D60",
+    "inserted": "#0E6B4A",
+    "tag": "#B41C68",
+    "constant": "#8A4A00",
+    "number": "#8A5200",
+    "string": "#0E6B4A",
+    "attrName": "#6E28BE",
+    "builtin": "#5430B8",
+    "operator": "#343C8A",
+    "variable": "#221E40",
+    "attrValue": "#0B6678",
+    "keyword": "#7428BA",
+    "function": "#1460A8",
+    "className": "#8A4010",
+    "regex": "#AE1A5E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini/prism-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gemini/prism-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/gemini/prism-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

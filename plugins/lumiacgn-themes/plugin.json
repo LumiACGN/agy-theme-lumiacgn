@@ -1,0 +1,21 @@
+{
+  "name": "lumiacgn-themes",
+  "displayName": "LumiACGN Themes",
+  "version": "1.0.0",
+  "author": {
+    "name": "LumiACGN",
+    "url": "https://github.com/LumiACGN"
+  },
+  "homepage": "https://github.com/LumiACGN/agy-theme-lumiacgn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LumiACGN/agy-theme-lumiacgn.git"
+  },
+  "description": "Handcrafted 4K ACGN themes for Antigravity — fluffy animated Fumo plushies (Kisaki Tsukiyashiro), expressive Magical Girl B&W Manga (Moria Ruruka), and ultra-vibrant starry Gemini constellation themes, calibrated for 27\" 4K displays.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Preview Gemini Starlight Nebula dark theme",
+    "Switch to Moria Ruruka Gothic Dark manga theme",
+    "Compare Kisaki Fumo Smooth vs Stop-Motion presets"
+  ]
+}

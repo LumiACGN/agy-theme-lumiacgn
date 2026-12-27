@@ -1,0 +1,62 @@
+{
+  "id": "kisaki-fumo-smooth",
+  "label": "Kisaki Tsukiyashiro · Fumo Smooth",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAF9F4",
+    "foreground": "#242938",
+    "primary": "#4A58B8",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#1D7344",
+    "sidebar": "#F3EFE2",
+    "card": "#FFFEFC",
+    "homeGlow": "#B5C0F740",
+    "border": "#4A58B822",
+    "cardBorder": "#7C89D630",
+    "link": "#3948AA",
+    "success": "#1C6E42",
+    "warning": "#8A5600",
+    "error": "#AC2C54",
+    "sidebarStrong": "#EBE5D2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#4A58B844",
+    "cardBorderStrong": "#4A58B855"
+  },
+  "syntax": {
+    "comment": "#666C7E",
+    "punctuation": "#484F66",
+    "property": "#3447A6",
+    "deleted": "#A82A4E",
+    "inserted": "#196B40",
+    "tag": "#964673",
+    "constant": "#8F4A00",
+    "number": "#8A4F00",
+    "string": "#1B6B46",
+    "attrName": "#4A50B5",
+    "builtin": "#6D3BA8",
+    "operator": "#3B4A82",
+    "variable": "#2A3046",
+    "attrValue": "#1C6854",
+    "keyword": "#5C3AA6",
+    "function": "#2D4DA8",
+    "className": "#8C4212",
+    "regex": "#9E3156"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/kisaki/home-smooth.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/kisaki/chat-smooth.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/kisaki/column-stitch.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

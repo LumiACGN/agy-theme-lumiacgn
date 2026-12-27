@@ -1,0 +1,62 @@
+{
+  "id": "ruruka-manga-manuscript",
+  "label": "Moria Ruruka · 漫画原稿刊",
+  "mode": "light",
+  "seeds": {
+    "background": "#F7F5F0",
+    "foreground": "#16141A",
+    "primary": "#B01957",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#18643D",
+    "sidebar": "#ECE7DC",
+    "card": "#FFFFFF",
+    "homeGlow": "#B019571F",
+    "border": "#16141A24",
+    "cardBorder": "#16141A36",
+    "link": "#8F1447",
+    "success": "#18643D",
+    "warning": "#8A5200",
+    "error": "#AD1E47",
+    "sidebarStrong": "#E0D9CA",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#16141A48",
+    "cardBorderStrong": "#16141A66"
+  },
+  "syntax": {
+    "comment": "#666068",
+    "punctuation": "#3A3540",
+    "property": "#2A4492",
+    "deleted": "#A81E47",
+    "inserted": "#18643D",
+    "tag": "#961E56",
+    "constant": "#8A4500",
+    "number": "#8A4F00",
+    "string": "#1A6440",
+    "attrName": "#4C349E",
+    "builtin": "#6E289E",
+    "operator": "#34304A",
+    "variable": "#201C28",
+    "attrValue": "#176054",
+    "keyword": "#8F1447",
+    "function": "#2A4492",
+    "className": "#7E3A12",
+    "regex": "#9E1F54"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ruruka/manga-a-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ruruka/manga-a-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/ruruka/manga-a-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

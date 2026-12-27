@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <style>
+    @keyframes glint { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .glint { animation: glint 3.6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .glint { animation: none; opacity: 0.8; } }
+  </style>
+  <g fill="none" stroke-linecap="square">
+    <line x1="6" y1="8" x2="6" y2="992" stroke="#16141A" stroke-width="2.5" stroke-opacity="0.72" vector-effect="non-scaling-stroke"/>
+    <line x1="14" y1="16" x2="14" y2="984" stroke="#B01957" stroke-width="1" stroke-dasharray="10 10" stroke-opacity="0.45" vector-effect="non-scaling-stroke"/>
+    <line x1="986" y1="16" x2="986" y2="984" stroke="#B01957" stroke-width="1" stroke-dasharray="10 10" stroke-opacity="0.45" vector-effect="non-scaling-stroke"/>
+    <line x1="994" y1="8" x2="994" y2="992" stroke="#16141A" stroke-width="2.5" stroke-opacity="0.72" vector-effect="non-scaling-stroke"/>
+  </g>
+  <svg x="0" y="0" width="60" height="60" viewBox="0 0 60 60" preserveAspectRatio="xMinYMin meet">
+    <path d="M4 18h14M18 4v14M10 10l8 8" stroke="#16141A" stroke-width="2" fill="none" stroke-opacity="0.75"/>
+    <path class="glint" d="M30 12l2.2 5.8L38 20l-5.8 2.2L30 28l-2.2-5.8L22 20l5.8-2.2Z" fill="#B01957"/>
+  </svg>
+  <svg x="940" y="0" width="60" height="60" viewBox="0 0 60 60" preserveAspectRatio="xMaxYMin meet">
+    <path d="M56 18H42M42 4v14M50 10l-8 8" stroke="#16141A" stroke-width="2" fill="none" stroke-opacity="0.75"/>
+    <path class="glint" d="M30 12l2.2 5.8L38 20l-5.8 2.2L30 28l-2.2-5.8L22 20l5.8-2.2Z" fill="#B01957"/>
+  </svg>
+  <svg x="0" y="940" width="60" height="60" viewBox="0 0 60 60" preserveAspectRatio="xMinYMax meet">
+    <path d="M4 42h14M18 56V42M10 50l8-8" stroke="#16141A" stroke-width="2" fill="none" stroke-opacity="0.75"/>
+  </svg>
+  <svg x="940" y="940" width="60" height="60" viewBox="0 0 60 60" preserveAspectRatio="xMaxYMax meet">
+    <path d="M56 42H42M42 56V42M50 50l-8-8" stroke="#16141A" stroke-width="2" fill="none" stroke-opacity="0.75"/>
+  </svg>
+</svg>

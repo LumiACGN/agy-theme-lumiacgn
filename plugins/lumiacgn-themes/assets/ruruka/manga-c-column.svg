@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <style>
+    @keyframes pop { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .pop { animation: pop 3.0s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .pop { animation: none; opacity: 0.85; } }
+  </style>
+  <g fill="none" stroke-linecap="round">
+    <line x1="6" y1="8" x2="6" y2="992" stroke="#7432CC" stroke-width="2.5" stroke-opacity="0.68" vector-effect="non-scaling-stroke"/>
+    <line x1="14" y1="16" x2="14" y2="984" stroke="#CC2268" stroke-width="1.5" stroke-dasharray="10 8" stroke-opacity="0.52" vector-effect="non-scaling-stroke"/>
+    <line x1="986" y1="16" x2="986" y2="984" stroke="#CC2268" stroke-width="1.5" stroke-dasharray="10 8" stroke-opacity="0.52" vector-effect="non-scaling-stroke"/>
+    <line x1="994" y1="8" x2="994" y2="992" stroke="#7432CC" stroke-width="2.5" stroke-opacity="0.68" vector-effect="non-scaling-stroke"/>
+  </g>
+  <svg x="0" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMinYMin meet">
+    <path d="M4 16h12M16 4v12" stroke="#7432CC" stroke-width="2.2" fill="none"/>
+    <path class="pop" d="M28 10l2.8 7.2L38 20l-7.2 2.8L28 30l-2.8-7.2L18 20l7.2-2.8Z" fill="#CC2268"/>
+  </svg>
+  <svg x="944" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMaxYMin meet">
+    <path d="M52 16H40M40 4v12" stroke="#7432CC" stroke-width="2.2" fill="none"/>
+    <path class="pop" d="M28 10l2.8 7.2L38 20l-7.2 2.8L28 30l-2.8-7.2L18 20l7.2-2.8Z" fill="#7432CC"/>
+  </svg>
+  <svg x="0" y="944" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMinYMax meet">
+    <path d="M4 40h12M16 52V40" stroke="#CC2268" stroke-width="2.2" fill="none"/>
+  </svg>
+  <svg x="944" y="944" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMaxYMax meet">
+    <path d="M52 40H40M40 52V40" stroke="#CC2268" stroke-width="2.2" fill="none"/>
+  </svg>
+</svg>

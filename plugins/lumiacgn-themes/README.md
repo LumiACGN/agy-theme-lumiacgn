@@ -1,0 +1,8 @@
+# LumiACGN Themes
+
+A collection of handcrafted **native 4K (`3840×2160`)** ACGN themes for Antigravity (**11 presets**):
+- **Kisaki Tsukiyashiro** — warm wool-felt Fumo plushie light themes with 4K animated blinking WebPs (`Smooth` 36-frame variable-FPS & `定格` 12-frame stop-motion) and warm apricot-cream sidebar (`#F3EFE2`).
+- **Moria Ruruka** — expressive Magical Girl manga themes (`漫画原稿刊` Light, `暗夜哥特漫` Dark, `双色特装版` Duotone Light, and `昼夜双生漫` paired Light+Dark).
+- **Gemini** — ultra-vibrant starry bishoujo × Gemini constellation themes (`霓虹星穹` Dark, `极光棱镜` Light, and `双子星辉` paired Castor Light + Pollux Dark) featuring the authentic Castor/Pollux star map, full-body showcase cutout, heterochromia accents, and orbiting iridescent star SVGs.
+
+Apply any preset from this plugin page or switch anytime under **Settings > Appearance > Preset**.

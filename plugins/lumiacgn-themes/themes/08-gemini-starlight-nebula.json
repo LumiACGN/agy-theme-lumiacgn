@@ -1,0 +1,62 @@
+{
+  "id": "gemini-starlight-nebula",
+  "label": "Gemini · 霓虹星穹",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0C0B1C",
+    "foreground": "#F0EEFF",
+    "primary": "#6A5AE0",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#5CE8FF",
+    "sidebar": "#14122B",
+    "card": "#181633",
+    "homeGlow": "#6F8CFF40",
+    "border": "#38E8FF2A",
+    "cardBorder": "#D66BFF42",
+    "link": "#72D8FF",
+    "success": "#6EEBA8",
+    "warning": "#FFD059",
+    "error": "#FF78B0",
+    "sidebarStrong": "#1E1A3E",
+    "cardStrong": "#221E44",
+    "borderStrong": "#38E8FF5C",
+    "cardBorderStrong": "#FF4D9E6E"
+  },
+  "syntax": {
+    "comment": "#9C96C2",
+    "punctuation": "#CAC4EC",
+    "property": "#7CE4FF",
+    "deleted": "#FF80B4",
+    "inserted": "#6EEBA8",
+    "tag": "#FF8CC2",
+    "constant": "#FFD059",
+    "number": "#FFCF66",
+    "string": "#7DF0BA",
+    "attrName": "#BFA8FF",
+    "builtin": "#DF98FF",
+    "operator": "#E2CCFF",
+    "variable": "#EAE6FF",
+    "attrValue": "#72E6E2",
+    "keyword": "#D894FF",
+    "function": "#72CCFF",
+    "className": "#FFD476",
+    "regex": "#FF9CC6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gemini/nebula-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gemini/nebula-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/gemini/nebula-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

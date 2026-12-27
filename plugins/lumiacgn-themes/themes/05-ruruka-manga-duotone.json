@@ -1,0 +1,62 @@
+{
+  "id": "ruruka-manga-duotone",
+  "label": "Moria Ruruka · 双色特装版",
+  "mode": "light",
+  "seeds": {
+    "background": "#F9F6FB",
+    "foreground": "#1E1728",
+    "primary": "#7432CC",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#B41E5C",
+    "sidebar": "#ECE4F7",
+    "card": "#FFFFFF",
+    "homeGlow": "#7432CC26",
+    "border": "#7432CC28",
+    "cardBorder": "#7432CC40",
+    "link": "#6024B8",
+    "success": "#186442",
+    "warning": "#8A5000",
+    "error": "#B41E5C",
+    "sidebarStrong": "#E0D3F2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#7432CC52",
+    "cardBorderStrong": "#CC226866"
+  },
+  "syntax": {
+    "comment": "#695D7A",
+    "punctuation": "#403452",
+    "property": "#6024B8",
+    "deleted": "#B41E5C",
+    "inserted": "#186442",
+    "tag": "#BA1E60",
+    "constant": "#8A4400",
+    "number": "#8A4C00",
+    "string": "#1A6444",
+    "attrName": "#7432CC",
+    "builtin": "#542CB0",
+    "operator": "#483078",
+    "variable": "#261E34",
+    "attrValue": "#186058",
+    "keyword": "#7432CC",
+    "function": "#BA1E60",
+    "className": "#863814",
+    "regex": "#A81E56"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ruruka/manga-c-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ruruka/manga-c-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/ruruka/manga-c-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

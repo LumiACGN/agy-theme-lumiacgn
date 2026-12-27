@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <g fill="none" stroke-linecap="round">
+    <line x1="8" y1="12" x2="8" y2="988" stroke="#7C89D6" stroke-width="2" stroke-dasharray="10 10" stroke-opacity="0.44" vector-effect="non-scaling-stroke"/>
+    <line x1="16" y1="18" x2="16" y2="982" stroke="#E0A636" stroke-width="1.5" stroke-dasharray="6 14" stroke-opacity="0.30" vector-effect="non-scaling-stroke"/>
+    <line x1="984" y1="18" x2="984" y2="982" stroke="#E0A636" stroke-width="1.5" stroke-dasharray="6 14" stroke-opacity="0.30" vector-effect="non-scaling-stroke"/>
+    <line x1="992" y1="12" x2="992" y2="988" stroke="#7C89D6" stroke-width="2" stroke-dasharray="10 10" stroke-opacity="0.44" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>

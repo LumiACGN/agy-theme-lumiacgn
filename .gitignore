@@ -1,0 +1,17 @@
+# Local build scratch, raw generated assets, and QA dumps
+raw_assets/
+qa_previews/
+concept_previews/
+scripts/
+plugin/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

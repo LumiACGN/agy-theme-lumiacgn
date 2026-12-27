@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="gemNebulaL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38E8FF"/>
+      <stop offset="35%" stop-color="#6F8CFF"/>
+      <stop offset="70%" stop-color="#D66BFF"/>
+      <stop offset="100%" stop-color="#FF4D9E"/>
+    </linearGradient>
+    <linearGradient id="gemNebulaR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD15C"/>
+      <stop offset="40%" stop-color="#FF4D9E"/>
+      <stop offset="75%" stop-color="#6F8CFF"/>
+      <stop offset="100%" stop-color="#38E8FF"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    .orbit { transform-origin: 28px 28px; animation: spin 26s linear infinite; }
+    .tw { animation: twinkle 3.2s ease-in-out infinite; }
+    .tw2 { animation: twinkle 4.1s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .orbit, .tw, .tw2 { animation: none; } }
+  </style>
+  <g fill="none" stroke-linecap="round">
+    <line x1="6" y1="10" x2="6" y2="990" stroke="url(#gemNebulaL)" stroke-width="2" stroke-opacity="0.72" vector-effect="non-scaling-stroke"/>
+    <line x1="14" y1="22" x2="14" y2="978" stroke="#38E8FF" stroke-width="1" stroke-dasharray="8 12" stroke-opacity="0.38" vector-effect="non-scaling-stroke"/>
+    <line x1="986" y1="22" x2="986" y2="978" stroke="#FFD15C" stroke-width="1" stroke-dasharray="8 12" stroke-opacity="0.38" vector-effect="non-scaling-stroke"/>
+    <line x1="994" y1="10" x2="994" y2="990" stroke="url(#gemNebulaR)" stroke-width="2" stroke-opacity="0.72" vector-effect="non-scaling-stroke"/>
+  </g>
+  <svg x="0" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMinYMin meet">
+    <g class="orbit" fill="none">
+      <circle cx="28" cy="28" r="14" stroke="#FF4D9E" stroke-width="1.1" stroke-dasharray="4 4" stroke-opacity="0.8"/>
+      <circle cx="28" cy="14" r="2.2" fill="#FFD15C"/>
+    </g>
+    <path class="tw" d="M28 17l2.8 8.2L39 28l-8.2 2.8L28 39l-2.8-8.2L17 28l8.2-2.8Z" fill="#38E8FF"/>
+  </svg>
+  <svg x="944" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMaxYMin meet">
+    <g class="orbit" fill="none">
+      <circle cx="28" cy="28" r="14" stroke="#38E8FF" stroke-width="1.1" stroke-dasharray="4 4" stroke-opacity="0.8"/>
+      <circle cx="28" cy="14" r="2.2" fill="#FF4D9E"/>
+    </g>
+    <path class="tw2" d="M28 17l2.8 8.2L39 28l-8.2 2.8L28 39l-2.8-8.2L17 28l8.2-2.8Z" fill="#FFD15C"/>
+  </svg>
+  <svg x="0" y="944" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMinYMax meet">
+    <path class="tw2" d="M18 32l2.2 5.8L26 40l-5.8 2.2L18 48l-2.2-5.8L10 40l5.8-2.2Z" fill="#D66BFF"/>
+  </svg>
+  <svg x="944" y="944" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMaxYMax meet">
+    <path class="tw" d="M38 32l2.2 5.8L46 40l-5.8 2.2L38 48l-2.2-5.8L30 40l5.8-2.2Z" fill="#FF4D9E"/>
+  </svg>
+</svg>

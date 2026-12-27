@@ -1,0 +1,62 @@
+{
+  "id": "ruruka-manga-dual-dark",
+  "label": "Moria Ruruka · 昼夜双生漫",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111016",
+    "foreground": "#F2EFF7",
+    "primary": "#C92464",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#7CE0B6",
+    "sidebar": "#191624",
+    "card": "#1C1926",
+    "homeGlow": "#D9A74A38",
+    "border": "#D9A74A30",
+    "cardBorder": "#D9A74A46",
+    "link": "#F487B4",
+    "success": "#74DBA8",
+    "warning": "#EAC16A",
+    "error": "#F47E9E",
+    "sidebarStrong": "#231E34",
+    "cardStrong": "#252034",
+    "borderStrong": "#D9A74A5A",
+    "cardBorderStrong": "#E0307478"
+  },
+  "syntax": {
+    "comment": "#A49AB8",
+    "punctuation": "#CFC7DE",
+    "property": "#BFA4FC",
+    "deleted": "#F484A4",
+    "inserted": "#7CE0B6",
+    "tag": "#F48BB4",
+    "constant": "#F0C872",
+    "number": "#F0C872",
+    "string": "#8CE2BE",
+    "attrName": "#D0B4FC",
+    "builtin": "#D6A8FF",
+    "operator": "#E2D0F4",
+    "variable": "#EAE4F4",
+    "attrValue": "#8CDAD4",
+    "keyword": "#F482B2",
+    "function": "#BFA4FC",
+    "className": "#F2CA7A",
+    "regex": "#F6A2BC"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ruruka/manga-b-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ruruka/manga-b-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/ruruka/manga-b-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
