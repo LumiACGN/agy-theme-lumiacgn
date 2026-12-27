@@ -88,4 +88,4 @@ python src/build_plugin.py         # Regenerate JSONs, run WCAG AA + integrity a
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for plugin manifests, scripts, and tooling. Third-party character designs and artwork remain the property of their respective creators.
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE) for plugin manifests, scripts, and tooling. Third-party character designs and artwork remain the property of their respective creators.
